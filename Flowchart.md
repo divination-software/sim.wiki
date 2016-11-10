@@ -2,8 +2,8 @@
 
 ID | Object Description
 --- | ---
-0 | An edge with `source=1` and `target=2`
-1 | An edge with `source=2` and `target=3`
+0 | An edge with `source=2` and `target=3`
+1 | An edge with `source=3` and `target=4`
 2 | A Source
 3 | An Action
 4 | An Exit
